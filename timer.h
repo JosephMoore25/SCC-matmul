@@ -24,6 +24,13 @@ static inline double wall_time(void)
 
 #else   /* Linux, including Isambard 3 and WSL */
 
+/* Expose clock_gettime/CLOCK_MONOTONIC even under -std=c11. This only takes
+ * effect if no system header has been included yet, so harness.c also sets it
+ * at the very top. */
+#ifndef _POSIX_C_SOURCE
+#define _POSIX_C_SOURCE 199309L
+#endif
+
 #include <time.h>
 
 static inline double wall_time(void)

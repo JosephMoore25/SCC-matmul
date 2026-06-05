@@ -1,3 +1,9 @@
+/* Ask glibc for clock_gettime/CLOCK_MONOTONIC under -std=c11. Must come before
+ * any system header. */
+#ifndef _POSIX_C_SOURCE
+#define _POSIX_C_SOURCE 199309L
+#endif
+
 /*
  * Test and timing harness for the matmul exercise.
  *
