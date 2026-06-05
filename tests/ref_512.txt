@@ -1,0 +1,4 @@
+n 512
+seed 0x00005BA0
+checksum 55636
+hash 0xb3f9149ee32dfde9

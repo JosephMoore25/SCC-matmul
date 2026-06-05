@@ -1,0 +1,4 @@
+n 256
+seed 0x00003039
+checksum -10054
+hash 0x85548ff12a457172

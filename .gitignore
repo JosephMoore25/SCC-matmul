@@ -1,0 +1,16 @@
+# Build artefacts
+matmul
+matmul.exe
+*.o
+*.obj
+
+# Keep the worked solution out of the repo.
+solution/
+*_solution.c
+example_*.c
+
+# Editor / OS noise
+.vscode/
+.idea/
+*.swp
+.DS_Store

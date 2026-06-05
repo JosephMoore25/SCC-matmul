@@ -1,0 +1,4 @@
+n 1024
+seed 0x00008707
+checksum -23578
+hash 0x5bd2d8c5671e70fe
